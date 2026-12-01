@@ -1,5 +1,7 @@
 # ДЗ 1. Предсказание цены автомобиля
 
+[Приложение Streamlit](https://ml-al-hw1git-5sa9hgrzpwtzwdntqurzkw.streamlit.app/) | [Репозиторий GitHub](https://github.com/genshawty/ml-al-hw1)
+
 Цель - предсказать `selling_price` по характеристикам автомобиля. Все эксперименты и результаты ячеек сохранены в [ноутбуке](HW1_Regression_with_inference_base.ipynb).
 
 ## Что сделал
